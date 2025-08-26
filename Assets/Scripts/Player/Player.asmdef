@@ -1,0 +1,19 @@
+{
+  "name": "Compuesto.Player",
+  "references": [
+    "Compuesto.Core",
+    "Compuesto.Weapons",
+    "Compuesto.Systems",
+    "Compuesto.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
+

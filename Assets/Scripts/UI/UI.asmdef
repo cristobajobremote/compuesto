@@ -1,0 +1,17 @@
+{
+  "name": "Compuesto.UI",
+  "references": [
+    "Compuesto.Core",
+    "Compuesto.Systems"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
+
